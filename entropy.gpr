@@ -5,6 +5,6 @@ project Entropy is
    for Main use ("tests.adb");
    
    package Compiler is
-      for Switches ("Ada") use ("-g", "-O2", "-gnatwa");
+      for Switches ("Ada") use ("-g", "-O2", "-gnat2022", "-gnatwa");
    end Compiler;
 end Entropy;

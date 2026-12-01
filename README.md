@@ -9,7 +9,7 @@ This Ada project implements core theoretical **Entropy Encoding** algorithms use
 - **Shannon-Fano Coding Variant**: Top-down divide-and-conquer approach that sorts arrays and optimally partitions probabilities.
 - **Encoder**: Converts strings into uninterrupted binary string representations ("1001011...") checking constraints dynamically. 
 - **Robust Typing**: Custom Ada bounds and specific dictionary data models prevent misuse.
-- **Memory Safety**: Manual tree deallocation procedures using `Ada.Unchecked_Deallocation` to ensure zero-leak operations.
+- **Memory Safety**: The Huffman tree lives in a fixed-size node array, so there is no dynamic allocation and nothing to leak.
 
 ## Testing
 This project strictly enforces Verification & Validation (V&V) methodologies. The test framework adopts a cynical baseline: *it inherently assumes the code is faulty, and only passes if the software explicitly proves correctness.*
